@@ -1,0 +1,59 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.000 --> 00:00:05.700
+The owner signs in to Tijara. The password field stays masked.
+
+2
+00:00:05.780 --> 00:00:12.450
+The owner dashboard for Crescent Community Center, a fictional demo business: revenue collected, outstanding, expenses and recurring revenue.
+
+3
+00:00:12.520 --> 00:00:14.850
+Customers. Every record here belongs to this business only.
+
+4
+00:00:14.900 --> 00:00:23.200
+The owner adds a new fictional customer, Amira Delgado, and records her email consent.
+
+5
+00:00:23.250 --> 00:00:28.200
+The customer record is created.
+
+6
+00:00:28.250 --> 00:00:36.700
+A new invoice: choose the customer and a catalog product. The totals preview uses the same integer math as the server.
+
+7
+00:00:36.750 --> 00:00:42.580
+The draft is saved, then sent. Sending finalizes the draft and records it as sent.
+
+8
+00:00:42.630 --> 00:00:47.950
+The owner creates a payment link. The amount always comes from the invoice.
+
+9
+00:00:48.010 --> 00:00:51.780
+The customer opens the payment link. It is labelled "Demo: no money moves".
+
+10
+00:00:51.830 --> 00:00:57.860
+Simulated payment with Tijara's demo provider: no real money moves. The demo checkout reports a successful outcome.
+
+11
+00:00:57.910 --> 00:01:01.520
+Payment received. The customer gets a receipt marked as a demonstration payment.
+
+12
+00:01:01.570 --> 00:01:06.110
+Back in the owner's view, the invoice is marked Paid and the demo payment is recorded.
+
+13
+00:01:06.160 --> 00:01:09.140
+The Payments list shows it, labelled Demo.
+
+14
+00:01:09.190 --> 00:01:11.500
+Reports are computed from the same records.

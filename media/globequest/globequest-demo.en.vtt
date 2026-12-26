@@ -1,33 +1,95 @@
 WEBVTT
 
+NOTE Short lines that follow the captions already in the picture (Nov 28, 2026; cues 1–10 retimed Nov 30 to the on-screen onsets; cues 13 and 16 retimed Dec 24 to the frame where the picture's caption changes). Off by default on the site, and placed at the top so they never cover the on-screen ones.
+
 1
-00:00:00.000 --> 00:00:03.000
-GlobeQuest — fictional data, Basic planner (no AI model).
+00:00:00.000 --> 00:00:04.240 line:4%
+GlobeQuest: a full-stack travel planner. Fictional data, Basic planner (no AI model).
 
 2
-00:00:03.000 --> 00:00:26.858
-Anywhere: the dart can land on any of 232 eligible countries. Choosing Africa narrows the pool; Surprise me stays in Africa; Show anywhere returns to worldwide; the dart lands inside a real country.
+00:00:04.240 --> 00:00:07.760 line:4%
+Anywhere: the dart can land on any of 232 eligible countries, each equally likely.
 
 3
-00:00:26.858 --> 00:00:42.858
-Somalia’s country page: a detailed, sourced profile — geography, history, culture, places with access cautions, food — labelled Manual trips only.
+00:00:07.760 --> 00:00:11.880 line:4%
+Pick a region and the pool says so: Africa only.
 
 4
-00:00:42.858 --> 00:01:02.902
-A fictional Peru trip from Columbus (CMH): 6 days from May 10, 2027, 2 travelers, $2,000. The planner asks whether the budget includes flights, compares two routes and builds the trip summary and day cards.
+00:00:11.880 --> 00:00:16.400 line:4%
+Surprise me picks instantly from the region you chose, without changing it.
 
 5
-00:01:02.902 --> 00:01:14.243
-Removing a stop shows a preview of what changes, the time it frees and the budget effect. Cancel saves nothing; Apply saves once; after a reload the change is still there.
+00:00:16.400 --> 00:00:23.080 line:4%
+Clear the filter: worldwide again. Camera and selection never narrow the next throw.
 
 6
-00:01:14.243 --> 00:01:17.385
-Find flights prepares the search from the saved trip: round trip, CMH to Lima, May 10 to May 15.
+00:00:23.080 --> 00:00:28.280 line:4%
+Throw dart: it lands inside a real country, ready to explore, plan or find flights.
 
 7
-00:01:17.385 --> 00:01:23.385
-Google Flights opens with that route and those dates. Fares and availability are shown by Google; GlobeQuest doesn’t show prices.
+00:00:28.280 --> 00:00:32.240 line:4%
+Somalia: a detailed, sourced profile, honestly labelled “Manual trips only”.
 
 8
-00:01:23.385 --> 00:01:25.920
-GlobeQuest: full-stack travel planning with an optional local AI assistant.
+00:00:32.240 --> 00:00:36.600 line:4%
+Geography, history, culture and daily life.
+
+9
+00:00:36.600 --> 00:00:41.360 line:4%
+Places, with why they matter and access cautions from official advice.
+
+10
+00:00:41.360 --> 00:00:43.000 line:4%
+Real dishes and drinks, each with its source.
+
+11
+00:00:43.000 --> 00:00:46.000 line:4%
+Peru has verified route data, so the Basic planner builds the itinerary.
+
+12
+00:00:46.000 --> 00:00:48.520 line:4%
+A fictional trip from CMH: 6 days from May 10, 2027, 2 travelers, $2,000.
+
+13
+00:00:48.520 --> 00:00:51.000 line:4%
+First question: does the $2,000 include international flights?
+
+14
+00:00:51.000 --> 00:00:55.000 line:4%
+Two routes compared before saving: estimates, warnings and what each leaves out.
+
+15
+00:00:55.000 --> 00:00:59.440 line:4%
+Summary first: where you sleep, transfers, budget and what it excludes.
+
+16
+00:00:59.440 --> 00:01:03.000 line:4%
+Day cards for morning, afternoon and evening. Unpriced legs show “—”, never $0.
+
+17
+00:01:03.000 --> 00:01:07.000 line:4%
+Remove a stop: a preview shows the change, the time it frees and the budget effect.
+
+18
+00:01:07.000 --> 00:01:09.000 line:4%
+Cancel: the trip is unchanged.
+
+19
+00:01:09.000 --> 00:01:12.000 line:4%
+Apply: saved exactly once, and it can be undone.
+
+20
+00:01:12.000 --> 00:01:14.000 line:4%
+Reopened: the approved edit is still there.
+
+21
+00:01:14.000 --> 00:01:17.385 line:4%
+Find flights prepares the search: round trip, CMH to Lima, May 10 to May 15.
+
+22
+00:01:17.385 --> 00:01:23.400 line:4%
+Google Flights opens with that route and those dates. Prices come from Google, not GlobeQuest.
+
+23
+00:01:23.400 --> 00:01:25.920 line:4%
+GlobeQuest: full-stack travel planning, with an optional local AI assistant.
