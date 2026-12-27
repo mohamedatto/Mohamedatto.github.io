@@ -1,0 +1,75 @@
+WEBVTT
+
+NOTE BudgetFlow demo. Recorded from the real application running locally with fictional data.
+
+1
+00:00:00.000 --> 00:00:03.400
+BudgetFlow demo: a full-stack personal finance and investment platform, recorded from the real application with a fictional demo account.
+
+2
+00:00:03.400 --> 00:00:07.180
+BudgetFlow overview: income, spending, balances, portfolio value and net worth, all from one fictional demo account.
+
+3
+00:00:07.180 --> 00:00:13.635
+Every total is computed server-side in PostgreSQL NUMERIC and Python Decimal; the browser only formats it.
+
+4
+00:00:13.635 --> 00:00:17.370
+Adding an expense: validated in the form with Zod, then again by the FastAPI schema.
+
+5
+00:00:17.370 --> 00:00:21.051
+Transactions: search, filters and sorting across accounts; transfers never count as income or spending.
+
+6
+00:00:21.051 --> 00:00:24.251
+Monthly budgets per category. Spent and remaining are recalculated from transactions on every request.
+
+7
+00:00:24.251 --> 00:00:27.302
+Warnings at 85% and over budget, so problem categories stand out.
+
+8
+00:00:27.302 --> 00:00:31.510
+Investments: holdings with average-cost basis, realized and unrealized gains, dividends and allocation.
+
+9
+00:00:31.510 --> 00:00:34.948
+Prices are entered or imported, never fetched or invented; these are labeled sample prices.
+
+10
+00:00:34.948 --> 00:00:39.157
+Net worth combines accounts, the portfolio and recorded assets, minus debts.
+
+11
+00:00:39.157 --> 00:00:42.362
+Dated snapshots track net worth over time.
+
+12
+00:00:42.362 --> 00:00:49.001
+Analytics: income vs expenses by month, net cash flow, spending by category and recurring charges.
+
+13
+00:00:49.001 --> 00:00:52.402
+CSV import: upload a bank statement, map its columns, then review before anything is saved.
+
+14
+00:00:52.402 --> 00:00:55.481
+Preamble lines, split debit/credit columns and (45.00) negatives are detected automatically.
+
+15
+00:00:55.481 --> 00:00:58.895
+Review: invalid rows are listed with the reason, before anything is saved.
+
+16
+00:00:58.895 --> 00:01:04.458
+A row already in the account is flagged as a possible duplicate and skipped unless you choose to import it.
+
+17
+00:01:04.458 --> 00:01:11.277
+Import complete: valid rows saved, duplicates and invalid rows skipped, with undo in the import history.
+
+18
+00:01:11.277 --> 00:01:13.877
+Functional local demonstration with fictional sample data. Investment prices are entered or imported sample values, not market data.

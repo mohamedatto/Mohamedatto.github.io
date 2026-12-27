@@ -1,59 +1,67 @@
 WEBVTT
-Kind: captions
-Language: en
+
+NOTE Tijara demo. Recorded from the real application running locally with fictional data.
 
 1
-00:00:00.000 --> 00:00:05.700
-The owner signs in to Tijara. The password field stays masked.
+00:00:00.000 --> 00:00:03.400
+Tijara demo: a multi-tenant billing and payments app, recorded from the real application with fictional data.
 
 2
-00:00:05.780 --> 00:00:12.450
-The owner dashboard for Crescent Community Center, a fictional demo business: revenue collected, outstanding, expenses and recurring revenue.
+00:00:03.400 --> 00:00:11.909
+The owner of a fictional community center opens Tijara: revenue collected, outstanding balances, recurring revenue and overdue alerts at a glance.
 
 3
-00:00:12.520 --> 00:00:14.850
-Customers. Every record here belongs to this business only.
+00:00:11.909 --> 00:00:14.000
+Customers: every person and household, with status, contact consent and tags.
 
 4
-00:00:14.900 --> 00:00:23.200
-The owner adds a new fictional customer, Amira Delgado, and records her email consent.
+00:00:14.000 --> 00:00:16.842
+Adding a new fictional customer with email consent recorded.
 
 5
-00:00:23.250 --> 00:00:28.200
-The customer record is created.
+00:00:16.842 --> 00:00:20.486
+The customer record: contact details, consent, household and billing in one place.
 
 6
-00:00:28.250 --> 00:00:36.700
-A new invoice: choose the customer and a catalog product. The totals preview uses the same integer math as the server.
+00:00:20.486 --> 00:00:23.983
+A new invoice: pick the customer and a catalog product; totals are computed in integer cents.
 
 7
-00:00:36.750 --> 00:00:42.580
-The draft is saved, then sent. Sending finalizes the draft and records it as sent.
+00:00:23.983 --> 00:00:29.922
+The draft is saved. Sending it finalizes the invoice and records it as sent.
 
 8
-00:00:42.630 --> 00:00:47.950
-The owner creates a payment link. The amount always comes from the invoice.
+00:00:29.922 --> 00:00:32.946
+The customer opens the payment link. Payments here use Tijara's demonstration provider: no money moves.
 
 9
-00:00:48.010 --> 00:00:51.780
-The customer opens the payment link. It is labelled "Demo: no money moves".
+00:00:32.946 --> 00:00:35.975
+A clearly labeled demonstration checkout stands in for Stripe or Square test mode.
 
 10
-00:00:51.830 --> 00:00:57.860
-Simulated payment with Tijara's demo provider: no real money moves. The demo checkout reports a successful outcome.
+00:00:35.975 --> 00:00:38.576
+Payment received: the customer gets a receipt and the invoice updates on its own.
 
 11
-00:00:57.910 --> 00:01:01.520
-Payment received. The customer gets a receipt marked as a demonstration payment.
+00:00:38.576 --> 00:00:44.603
+Back in the owner view, the invoice is paid in full and its history shows each step.
 
 12
-00:01:01.570 --> 00:01:06.110
-Back in the owner's view, the invoice is marked Paid and the demo payment is recorded.
+00:00:44.603 --> 00:00:47.292
+The payment appears in Payments, labeled Demo.
 
 13
-00:01:06.160 --> 00:01:09.140
-The Payments list shows it, labelled Demo.
+00:00:47.292 --> 00:00:50.529
+Reports roll it into collected revenue, with receivables, aging and CSV export.
 
 14
-00:01:09.190 --> 00:01:11.500
-Reports are computed from the same records.
+00:00:50.529 --> 00:00:57.835
+Team: role-based access for Owner, Admin, Finance and Employee, enforced by the API.
+
+15
+00:00:57.835 --> 00:01:05.363
+Integrations accept test or sandbox credentials only: Stripe test mode and Square sandbox, never live keys.
+
+16
+00:01:05.363 --> 00:01:07.963
+Functional local demonstration. Payments are simulated; Stripe and Square integrations use test or sandbox environments.
