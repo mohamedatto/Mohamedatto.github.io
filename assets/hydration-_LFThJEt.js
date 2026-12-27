@@ -1,0 +1,1 @@
+import{i as e}from"./vendor-Dbam9wla.js";var t=e(),n=()=>()=>{},r=()=>(0,t.useSyncExternalStore)(n,()=>!0,()=>!1),i=new WeakSet;export{r as n,i as t};

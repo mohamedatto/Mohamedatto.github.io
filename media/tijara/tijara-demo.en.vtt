@@ -36,7 +36,7 @@ The customer opens the payment link. Payments here use Tijara's demonstration pr
 
 9
 00:00:32.946 --> 00:00:35.975
-A clearly labeled demonstration checkout stands in for Stripe or Square test mode.
+A clearly labeled demonstration checkout stands in for a real payment provider.
 
 10
 00:00:35.975 --> 00:00:38.576
@@ -60,8 +60,8 @@ Team: role-based access for Owner, Admin, Finance and Employee, enforced by the 
 
 15
 00:00:57.835 --> 00:01:05.363
-Integrations accept test or sandbox credentials only: Stripe test mode and Square sandbox, never live keys.
+Integrations: Stripe and Square accept only test or sandbox keys, never live ones. Neither is connected here.
 
 16
 00:01:05.363 --> 00:01:07.963
-Functional local demonstration. Payments are simulated; Stripe and Square integrations use test or sandbox environments.
+Functional local demonstration. Payments are simulated. Stripe and Square adapters are tested against mocks, not yet provider sandboxes.
