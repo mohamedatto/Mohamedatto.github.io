@@ -1,59 +1,55 @@
 WEBVTT
 
-NOTE SpendWise demo. Recorded from the real application running locally with fictional data.
+NOTE SpendWise demo. Recorded from the real application running locally.
 
 1
-00:00:00.000 --> 00:00:03.400
-SpendWise demo: a Java and JavaFX desktop budget tracker, recorded from the real application window with fictional data.
+00:00:00.000 --> 00:00:05.000
+Budgeting usually means a spreadsheet, or an app that wants a bank login. SpendWise needs neither.
 
 2
-00:00:03.400 --> 00:00:07.087
-SpendWise is a JavaFX desktop budget tracker. Everything lives in one local SQLite file: no account, no network.
+00:00:05.000 --> 00:00:07.987
+All data stays in one local SQLite file. No account needed.
 
 3
-00:00:07.087 --> 00:00:12.587
-One click loads five labeled sample entries and a $1,000 budget into an empty month, in one database transaction.
+00:00:07.987 --> 00:00:11.297
+One click adds five sample entries and a $1,000 budget.
 
 4
-00:00:12.587 --> 00:00:16.789
-Income, expenses, net and budget remaining, plus a spending-by-category chart, all recomputed from the month's rows.
+00:00:11.297 --> 00:00:15.009
+Income, expenses, net, and what’s left, with a chart by category.
 
 5
-00:00:16.789 --> 00:00:22.395
-Adding an expense: date, description, one of six categories, and an amount typed as text.
+00:00:15.009 --> 00:00:20.193
+Adding an expense: description, category, and amount.
 
 6
-00:00:22.395 --> 00:00:29.617
-The amount is parsed straight into integer cents and saved with a JDBC prepared statement: no floating-point money.
+00:00:20.193 --> 00:00:24.734
+The amount is saved as whole cents through a JDBC prepared statement.
 
 7
-00:00:29.617 --> 00:00:34.719
-Each save re-renders the cards, table and chart from a fresh MonthSummary.
+00:00:24.734 --> 00:00:28.659
+Each save recalculates the cards, table, and chart.
 
 8
-00:00:34.719 --> 00:00:41.303
-Expenses pass the $1,000 budget: the progress bar and remaining amount turn red (102% used, -$22.65 left).
+00:00:28.659 --> 00:00:32.990
+Over the $1,000 budget: the bar and the remaining amount turn red.
 
 9
-00:00:41.303 --> 00:00:47.370
-Budgets are stored per month. Raising it to $1,200 recomputes usage exactly from cents: 85% used, $177.35 left.
+00:00:32.990 --> 00:00:37.490
+Raising the budget to $1,200 brings usage down to 85%, with $177.35 left.
 
 10
-00:00:47.370 --> 00:00:52.692
-Search filters the table by description, category or type; the cards and chart still cover the whole month.
+00:00:37.490 --> 00:00:41.983
+Search filters the table. The cards still cover the whole month.
 
 11
-00:00:52.692 --> 00:00:59.440
-Clicking Amount sorts by signed cents: the largest expenses first, income last, not by the formatted text.
+00:00:41.983 --> 00:00:46.894
+Sorting by amount uses signed cents: largest expenses first, income last.
 
 12
-00:00:59.440 --> 00:01:04.507
-November is a separate fictional month: each view is one indexed date-range query on the transactions table.
+00:00:46.894 --> 00:00:51.496
+November is a separate month, read by an indexed date-range query.
 
 13
-00:01:04.507 --> 00:01:09.912
-Built with Java 17, JavaFX and SQLite over JDBC; the totals, search and storage logic are plain Java covered by JUnit tests.
-
-14
-00:01:09.912 --> 00:01:12.511
-SpendWise is a desktop application: data stays in a local SQLite file, and every entry shown is fictional.
+00:00:51.496 --> 00:00:55.496
+Every entry is fictional, and the data stays in one local SQLite file.

@@ -1,79 +1,79 @@
 WEBVTT
 
-NOTE GlobeQuest demo. Recorded from the real application running locally with fictional data.
+NOTE GlobeQuest demo. Recorded from the real application running locally.
 
 1
-00:00:00.000 --> 00:00:03.400
-GlobeQuest demo: a full-stack travel planner, recorded from the real application with a fictional trip.
+00:00:00.000 --> 00:00:05.000
+Travel ideas and trip planning live in separate tools. GlobeQuest takes one trip from idea to itinerary.
 
 2
-00:00:03.400 --> 00:00:08.047
-GlobeQuest opens on a real-time 3D Earth, rendered with three.js through React Three Fiber.
+00:00:05.000 --> 00:00:09.647
+GlobeQuest opens on a real-time 3D Earth, rendered with React Three Fiber.
 
 3
-00:00:08.047 --> 00:00:14.068
+00:00:09.647 --> 00:00:15.668
 Pick where the dart can land: the pool narrows to South America, each destination equally likely.
 
 4
-00:00:14.068 --> 00:00:19.907
+00:00:15.668 --> 00:00:19.707
 Throw dart: it lands on a real destination, with its sourced profile and next steps.
 
 5
-00:00:19.907 --> 00:00:22.946
+00:00:19.707 --> 00:00:22.746
 Surprise me picks again instantly from the same region.
 
 6
-00:00:22.946 --> 00:00:28.329
+00:00:22.746 --> 00:00:28.129
 Or search directly: type a country and the globe flies to it.
 
 7
-00:00:28.329 --> 00:00:33.254
-A curated, sourced guide: for Peru, 8 cities, 19 places, 10 dishes and 4 climate regions.
+00:00:28.129 --> 00:00:33.054
+A curated, sourced guide: for Peru, 8 cities, 19 places, 10 dishes, and 4 climate regions.
 
 8
-00:00:33.254 --> 00:00:38.503
+00:00:33.054 --> 00:00:38.303
 Cities & regions: what each base is known for and how long people usually stay.
 
 9
-00:00:38.503 --> 00:00:42.924
-Food & drink: signature dishes with ingredients, dietary notes and photo credits.
+00:00:38.303 --> 00:00:42.724
+Food & drink: signature dishes with ingredients, dietary notes, and photo credits.
 
 10
-00:00:42.924 --> 00:00:46.806
-Best time to visit by climate region: editorial ratings plus measured Open-Meteo averages, not forecasts.
+00:00:42.724 --> 00:00:46.606
+When to go: editorial ratings plus measured climate averages, not forecasts.
 
 11
-00:00:46.806 --> 00:00:50.455
-Peru has verified route data, so the rule-based Basic planner builds the trip. No AI model involved.
+00:00:46.606 --> 00:00:50.255
+Peru’s routes are curated, so the rule-based planner can build the trip.
 
 12
-00:00:50.455 --> 00:00:53.132
-It asks only what it still needs: does the $2,000 include international flights?
+00:00:50.255 --> 00:00:52.932
+It asks only what’s missing: are flights in the $2,000?
 
 13
-00:00:53.132 --> 00:00:57.594
-Two routes compared before anything is saved: estimated cost, transfers, transit time and feasibility.
+00:00:52.932 --> 00:00:57.394
+Two routes compared before saving: cost, transfers, transit time, and feasibility.
 
 14
-00:00:57.594 --> 00:01:02.549
-The trip summary: where you sleep, transfers and the budget, every figure labeled as an estimate.
+00:00:57.394 --> 00:01:02.349
+The trip summary: where you sleep, transfers, and the budget, every figure labeled as an estimate.
 
 15
-00:01:02.549 --> 00:01:07.226
-Day-by-day cards: morning, afternoon and evening, with travel times and why each stop was chosen.
+00:01:02.349 --> 00:01:07.026
+Day by day: morning, afternoon, and evening, with travel times and reasons.
 
 16
-00:01:07.226 --> 00:01:15.253
+00:01:07.026 --> 00:01:15.053
 Edits in plain language. Every change is validated by code and previewed with its budget effect.
 
 17
-00:01:15.253 --> 00:01:19.360
-Applied once and saved as a new revision: Cusco now gets days 4 to 6. Undo is one click away.
+00:01:15.053 --> 00:01:19.160
+Saved as a new revision: Cusco now gets days 4 to 6. Undo is one click away.
 
 18
-00:01:19.360 --> 00:01:24.136
+00:01:19.160 --> 00:01:23.936
 Find flights prepares a Google Flights search from the trip: Columbus to Lima on the trip dates.
 
 19
-00:01:24.136 --> 00:01:26.736
-Local demonstration with the rule-based Basic planner. Costs are planning estimates; flight fares are on Google Flights.
+00:01:23.936 --> 00:01:27.936
+Local demonstration. Costs are estimates; flight fares are on Google Flights.

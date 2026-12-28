@@ -1,67 +1,67 @@
 WEBVTT
 
-NOTE Tijara demo. Recorded from the real application running locally with fictional data.
+NOTE Tijara demo. Recorded from the real application running locally.
 
 1
-00:00:00.000 --> 00:00:03.400
-Tijara demo: a multi-tenant billing and payments app, recorded from the real application with fictional data.
+00:00:00.000 --> 00:00:05.000
+Customers, invoices, and payments sit in tools that never share a record. Tijara keeps them in one place.
 
 2
-00:00:03.400 --> 00:00:11.909
-The owner of a fictional community center opens Tijara: revenue collected, outstanding balances, recurring revenue and overdue alerts at a glance.
+00:00:05.000 --> 00:00:13.509
+The owner opens Tijara: revenue collected, what’s outstanding, recurring revenue, and overdue alerts.
 
 3
-00:00:11.909 --> 00:00:14.000
-Customers: every person and household, with status, contact consent and tags.
+00:00:13.509 --> 00:00:15.600
+Customers: contact details and tags.
 
 4
-00:00:14.000 --> 00:00:16.842
-Adding a new fictional customer with email consent recorded.
+00:00:15.600 --> 00:00:18.442
+Adding a fictional customer, with email consent recorded.
 
 5
-00:00:16.842 --> 00:00:20.486
-The customer record: contact details, consent, household and billing in one place.
+00:00:18.442 --> 00:00:22.086
+One record: contact details, consent, household, and billing.
 
 6
-00:00:20.486 --> 00:00:23.983
-A new invoice: pick the customer and a catalog product; totals are computed in integer cents.
+00:00:22.086 --> 00:00:25.583
+A new invoice: a customer, a catalog product, totals in integer cents.
 
 7
-00:00:23.983 --> 00:00:29.922
+00:00:25.583 --> 00:00:31.522
 The draft is saved. Sending it finalizes the invoice and records it as sent.
 
 8
-00:00:29.922 --> 00:00:32.946
-The customer opens the payment link. Payments here use Tijara's demonstration provider: no money moves.
+00:00:31.522 --> 00:00:34.546
+The customer opens the link. Payment is simulated: no money moves.
 
 9
-00:00:32.946 --> 00:00:35.975
-A clearly labeled demonstration checkout stands in for a real payment provider.
+00:00:34.546 --> 00:00:37.575
+A labeled demonstration checkout stands in for a provider.
 
 10
-00:00:35.975 --> 00:00:38.576
-Payment received: the customer gets a receipt and the invoice updates on its own.
+00:00:37.575 --> 00:00:40.176
+Paid. The receipt appears and the invoice updates.
 
 11
-00:00:38.576 --> 00:00:44.603
+00:00:40.176 --> 00:00:46.203
 Back in the owner view, the invoice is paid in full and its history shows each step.
 
 12
-00:00:44.603 --> 00:00:47.292
+00:00:46.203 --> 00:00:48.892
 The payment appears in Payments, labeled Demo.
 
 13
-00:00:47.292 --> 00:00:50.529
-Reports roll it into collected revenue, with receivables, aging and CSV export.
+00:00:48.892 --> 00:00:52.129
+Reports add it to revenue, with receivables, aging, and CSV export.
 
 14
-00:00:50.529 --> 00:00:57.835
-Team: role-based access for Owner, Admin, Finance and Employee, enforced by the API.
+00:00:52.129 --> 00:00:59.435
+Team: role-based access for Owner, Admin, Finance, and Employee, enforced by the API.
 
 15
-00:00:57.835 --> 00:01:05.363
+00:00:59.435 --> 00:01:06.963
 Integrations: Stripe and Square accept only test or sandbox keys, never live ones. Neither is connected here.
 
 16
-00:01:05.363 --> 00:01:07.963
-Functional local demonstration. Payments are simulated. Stripe and Square adapters are tested against mocks, not yet provider sandboxes.
+00:01:06.963 --> 00:01:10.963
+Payments are simulated. Stripe and Square adapters are tested against mocks only.
