@@ -3,77 +3,77 @@ WEBVTT
 NOTE GlobeQuest demo. Recorded from the real application running locally.
 
 1
-00:00:00.000 --> 00:00:05.000
+00:00:00.000 --> 00:00:05.600
 Travel ideas and trip planning live in separate tools. GlobeQuest takes one trip from idea to itinerary.
 
 2
-00:00:05.000 --> 00:00:09.647
+00:00:05.600 --> 00:00:10.247
 GlobeQuest opens on a real-time 3D Earth, rendered with React Three Fiber.
 
 3
-00:00:09.647 --> 00:00:15.668
+00:00:10.247 --> 00:00:15.168
 Pick where the dart can land: the pool narrows to South America, each destination equally likely.
 
 4
-00:00:15.668 --> 00:00:19.707
-Throw dart: it lands on a real destination, with its sourced profile and next steps.
+00:00:15.168 --> 00:00:19.207
+Throw dart: it lands on a real place, with its sourced profile and next steps.
 
 5
-00:00:19.707 --> 00:00:22.746
+00:00:19.207 --> 00:00:22.246
 Surprise me picks again instantly from the same region.
 
 6
-00:00:22.746 --> 00:00:28.129
+00:00:22.246 --> 00:00:27.629
 Or search directly: type a country and the globe flies to it.
 
 7
-00:00:28.129 --> 00:00:33.054
+00:00:27.629 --> 00:00:32.554
 A curated, sourced guide: for Peru, 8 cities, 19 places, 10 dishes, and 4 climate regions.
 
 8
-00:00:33.054 --> 00:00:38.303
+00:00:32.554 --> 00:00:37.803
 Cities & regions: what each base is known for and how long people usually stay.
 
 9
-00:00:38.303 --> 00:00:42.724
+00:00:37.803 --> 00:00:42.224
 Food & drink: signature dishes with ingredients, dietary notes, and photo credits.
 
 10
-00:00:42.724 --> 00:00:46.606
+00:00:42.224 --> 00:00:46.106
 When to go: editorial ratings plus measured climate averages, not forecasts.
 
 11
-00:00:46.606 --> 00:00:50.255
+00:00:46.106 --> 00:00:49.755
 Peru’s routes are curated, so the rule-based planner can build the trip.
 
 12
-00:00:50.255 --> 00:00:52.932
-It asks only what’s missing: are flights in the $2,000?
+00:00:49.755 --> 00:00:52.432
+It asks only what’s missing: does $2,000 cover flights?
 
 13
-00:00:52.932 --> 00:00:57.394
+00:00:52.432 --> 00:00:56.894
 Two routes compared before saving: cost, transfers, transit time, and feasibility.
 
 14
-00:00:57.394 --> 00:01:02.349
-The trip summary: where you sleep, transfers, and the budget, every figure labeled as an estimate.
+00:00:56.894 --> 00:01:01.849
+The trip summary: where you sleep, transfers, and a budget labeled as an estimate.
 
 15
-00:01:02.349 --> 00:01:07.026
+00:01:01.849 --> 00:01:06.526
 Day by day: morning, afternoon, and evening, with travel times and reasons.
 
 16
-00:01:07.026 --> 00:01:15.053
+00:01:06.526 --> 00:01:13.153
 Edits in plain language. Every change is validated by code and previewed with its budget effect.
 
 17
-00:01:15.053 --> 00:01:19.160
+00:01:13.153 --> 00:01:17.260
 Saved as a new revision: Cusco now gets days 4 to 6. Undo is one click away.
 
 18
-00:01:19.160 --> 00:01:23.936
-Find flights prepares a Google Flights search from the trip: Columbus to Lima on the trip dates.
+00:01:17.260 --> 00:01:22.036
+Find flights prepares a Google Flights search: Columbus to Lima on the trip dates.
 
 19
-00:01:23.936 --> 00:01:27.936
-Local demonstration. Costs are estimates; flight fares are on Google Flights.
+00:01:22.036 --> 00:01:27.036
+One trip, from idea to a validated itinerary. Costs are estimates; fares are on Google Flights.

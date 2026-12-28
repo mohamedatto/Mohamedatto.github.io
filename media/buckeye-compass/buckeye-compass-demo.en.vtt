@@ -3,73 +3,73 @@ WEBVTT
 NOTE Buckeye Compass demo. Recorded from the real application running locally.
 
 1
-00:00:00.000 --> 00:00:05.000
+00:00:00.000 --> 00:00:05.600
 Requirements, deadlines, and events are spread over dozens of official pages. Buckeye Compass connects them.
 
 2
-00:00:05.000 --> 00:00:08.553
-A fictional Ohio State student starts by choosing a major.
+00:00:05.600 --> 00:00:08.342
+A fictional Ohio State student chooses a major.
 
 3
-00:00:08.553 --> 00:00:11.356
+00:00:08.342 --> 00:00:12.648
 Search finds majors by name, abbreviation, degree, or campus.
 
 4
-00:00:11.356 --> 00:00:15.460
+00:00:12.648 --> 00:00:18.828
 Once saved, the major carries through the rest of the app.
 
 5
-00:00:15.460 --> 00:00:19.873
+00:00:18.828 --> 00:00:24.839
 A sample semester: plan rules check prerequisites, credit load, and meeting times.
 
 6
-00:00:19.873 --> 00:00:24.127
+00:00:24.839 --> 00:00:29.326
 Conflict found: CSE 2221 overlaps an English class by 15 minutes, twice a week.
 
 7
-00:00:24.127 --> 00:00:29.368
-Previewing an alternate section shows what changes before anything is saved: conflicts go from 1 to 0.
+00:00:29.326 --> 00:00:34.238
+Previewing another section shows the change before it is saved: conflicts go from 1 to 0.
 
 8
-00:00:29.368 --> 00:00:32.549
+00:00:34.238 --> 00:00:37.475
 Applied as a new revision, so nothing is silently overwritten.
 
 9
-00:00:32.549 --> 00:00:36.909
-Ask Compass, in guided mode, answers from plan rules and sourced data, with no AI model.
+00:00:37.475 --> 00:00:41.656
+Ask Compass, in guided mode, answers from plan rules and sourced data, no AI model.
 
 10
-00:00:36.909 --> 00:00:41.006
+00:00:41.656 --> 00:00:46.745
 It finds the first class with a known building and the nearest garages.
 
 11
-00:00:41.006 --> 00:00:45.997
+00:00:46.745 --> 00:00:51.721
 Opportunities for the saved major come first, then related fields and open-to-all.
 
 12
-00:00:45.997 --> 00:00:52.231
+00:00:51.721 --> 00:00:57.006
 Each card says why it is shown for this major and when its official page was last checked.
 
 13
-00:00:52.231 --> 00:00:56.248
-Preparation steps are suggestions; one becomes a task only when the student adds it.
+00:00:57.006 --> 00:01:01.066
+Preparation steps are suggestions. One becomes a task only when added.
 
 14
-00:00:56.248 --> 00:01:01.151
-My progress keeps the task next to the official event date, read from the source record each time.
+00:01:01.066 --> 00:01:06.119
+My progress keeps the task beside the official event date, read from the source record.
 
 15
-00:01:01.151 --> 00:01:06.714
-My Day for Friday: the student’s classes, the gap between them, and the time set aside for the task.
+00:01:06.119 --> 00:01:13.427
+My Day for Friday: classes, the gap between them, and the time set aside for the task.
 
 16
-00:01:06.714 --> 00:01:13.094
-The campus map opens at the class’s building, labeled a demo location, with the nearest garages.
+00:01:13.427 --> 00:01:18.601
+The campus map opens at the class’s building, labeled a demo location, with nearby garages.
 
 17
-00:01:13.094 --> 00:01:17.295
+00:01:18.601 --> 00:01:22.810
 Permit rules come from CampusParc’s table. A nearby garage may still be full.
 
 18
-00:01:17.295 --> 00:01:21.295
-Fictional student, fixed date. Independent project, not affiliated with Ohio State.
+00:01:22.810 --> 00:01:27.810
+Conflict fixed, next step planned. An independent project, not affiliated with Ohio State.

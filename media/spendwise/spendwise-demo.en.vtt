@@ -3,53 +3,57 @@ WEBVTT
 NOTE SpendWise demo. Recorded from the real application running locally.
 
 1
-00:00:00.000 --> 00:00:05.000
-Budgeting usually means a spreadsheet, or an app that wants a bank login. SpendWise needs neither.
+00:00:00.000 --> 00:00:05.600
+Budgeting usually means a spreadsheet or a bank login. SpendWise is a private desktop budget that needs neither.
 
 2
-00:00:05.000 --> 00:00:07.987
-All data stays in one local SQLite file. No account needed.
+00:00:05.601 --> 00:00:08.978
+A desktop app: all data stays in one local SQLite file.
 
 3
-00:00:07.987 --> 00:00:11.297
-One click adds five sample entries and a $1,000 budget.
+00:00:08.978 --> 00:00:12.776
+One click adds sample data. The cards and chart update at once.
 
 4
-00:00:11.297 --> 00:00:15.009
-Income, expenses, net, and what’s left, with a chart by category.
-
-5
-00:00:15.009 --> 00:00:20.193
+00:00:12.776 --> 00:00:19.941
 Adding an expense: description, category, and amount.
 
-6
-00:00:20.193 --> 00:00:24.734
+5
+00:00:19.941 --> 00:00:26.590
 The amount is saved as whole cents through a JDBC prepared statement.
 
-7
-00:00:24.734 --> 00:00:28.659
+6
+00:00:26.590 --> 00:00:32.791
 Each save recalculates the cards, table, and chart.
 
-8
-00:00:28.659 --> 00:00:32.990
+7
+00:00:32.791 --> 00:00:38.932
 Over the $1,000 budget: the bar and the remaining amount turn red.
 
-9
-00:00:32.990 --> 00:00:37.490
+8
+00:00:38.932 --> 00:00:43.974
 Raising the budget to $1,200 brings usage down to 85%, with $177.35 left.
 
-10
-00:00:37.490 --> 00:00:41.983
+9
+00:00:43.974 --> 00:00:48.530
 Search filters the table. The cards still cover the whole month.
 
-11
-00:00:41.983 --> 00:00:46.894
+10
+00:00:48.530 --> 00:00:55.175
 Sorting by amount uses signed cents: largest expenses first, income last.
 
-12
-00:00:46.894 --> 00:00:51.496
+11
+00:00:55.175 --> 00:00:58.948
 November is a separate month, read by an indexed date-range query.
 
+12
+00:00:58.948 --> 00:01:02.328
+The app is closed and its process has ended.
+
 13
-00:00:51.496 --> 00:00:55.496
-Every entry is fictional, and the data stays in one local SQLite file.
+00:01:02.328 --> 00:01:07.318
+Reopened: all eight December transactions and the $1,200 budget are still there.
+
+14
+00:01:07.318 --> 00:01:12.318
+Entries and budgets survive a restart, in one local SQLite file. Every entry is fictional.
